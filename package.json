@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.10",
-    "@sequencemedia/eslint-config-typescript": "0.2.24",
+    "@sequencemedia/eslint-config-typescript": "0.2.25",
     "@types/node": "^26.6.11",
     "eslint": "10.16.0",
     "globals": "^17.15.0",
