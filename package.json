@@ -18,8 +18,8 @@
     "prepare": "node husky.mjs"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.16",
-    "@sequencemedia/eslint-config-typescript": "0.2.35",
+    "@sequencemedia/eslint-config-standard": "0.4.17",
+    "@sequencemedia/eslint-config-typescript": "0.2.36",
     "@types/node": "^26.6.12",
     "eslint": "10.17.0",
     "globals": "^17.15.0",
